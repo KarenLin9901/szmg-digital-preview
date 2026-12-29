@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>深圳广电数字科技有限公司 · 产品与解决方案 · V7 预览</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>深圳广电数字科技有限公司 · 产品与解决方案 · V12 预览</title>
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="description" content="跟随深艾，穿越新闻现场。探索深圳广电数字科技的智能采编、智慧演播与多端传播产品。">
 <meta property="og:title" content="深圳广电数字科技有限公司 · 产品网站预览">
@@ -10,10 +10,14 @@
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://karenlin9901.github.io/szmg-digital-preview/assets/face.jpg">
 <link rel="icon" href="assets/signal.png">
+<link rel="preload" as="image" href="assets/p0.jpg">
+<link rel="preload" as="image" href="assets/p254.jpg">
+<link rel="preload" as="image" href="assets/p492.jpg">
+<link rel="preload" as="image" href="assets/p624.jpg">
 <meta name="theme-color" content="#080808">
 
-<link rel="stylesheet" href="style.css?v=5fda09caed">
-<script defer src="site.js?v=f93cf60c5e"></script>
+<link rel="stylesheet" href="style.css?v=8d31dbdb97">
+<script defer src="site.js?v=ae3f2db1bc"></script>
 </head>
 <body>
 <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -23,15 +27,15 @@
 </svg>
 <header>
 <a href="#home" class="brand"><svg><use href="#brand"/></svg><span>深圳广电数字科技有限公司<small>深圳广播电影电视集团旗下企业</small></span></a>
-<div class="direct"><a href="#home" aria-current="location">首页</a><a href="#signal">信号之旅</a><a href="#products">产品矩阵</a><a href="#work">应用场景</a><a href="#about">关于我们</a></div>
+<div class="direct"><a href="#home" aria-current="location">首页</a><a href="#signal">信号之旅</a><a href="#solutions">行业方案</a><a href="#products">产品矩阵</a><a href="#work">案例</a><a href="#about">关于我们</a><a href="#contact">联系</a></div>
 <div class="control">
 <button id="freeze" aria-label="暂停动效" title="暂停动效" aria-pressed="false"><b></b><b></b></button>
-<a class="pill contact" href="#contact">联系我们 <svg class="up"><use href="#arrow"/></svg></a>
+<button class="pill contact" data-setup><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="4" width="20" height="14" rx="3"/><path d="M12 18v4m-5 0h10"/><path fill="currentColor" stroke="none" d="M10 8v6l5-3z"/></svg>商务演示</button>
 <button class="menu" aria-expanded="false" aria-controls="navigation"><span>菜单</span><i></i><i></i></button>
 </div>
 <nav id="navigation" inert>
-<a href="#home">首页</a><a href="#signal">信号之旅</a><a href="#products">产品矩阵</a><a href="#work">应用场景</a><a href="#about">关于我们</a><a href="#contact">联系我们</a>
-</nav></header>
+<a href="#home">首页</a><a href="#signal">信号之旅</a><a href="#solutions">行业方案</a><a href="#products">产品矩阵</a><a href="#work">应用场景</a><a href="#about">关于我们</a><a href="#contact">联系我们</a>
+<button data-setup>商务演示</button></nav></header>
 <main>
 <section class="hero" id="home">
 <div class="stage" aria-label="媒体科技与产品展示">
@@ -49,30 +53,43 @@
 <div class="label"><i></i>SIGNAL JOURNEY</div>
 <svg class="ink" aria-hidden="true" viewBox="0 0 1000 120" preserveAspectRatio="none"><defs><linearGradient id="pulse"><stop stop-color="#ff8c38"/><stop offset=".53" stop-color="#ff4029"/><stop offset="1" stop-color="#ef226b"/></linearGradient></defs><path pathLength="1" d="M0 60H315C337.5 60 337.5 60 360 60C371.0 60 371.0 54 382 54C389.5 54 389.5 69 397 69C403.5 69 403.5 46 410 46C417.5 46 417.5 80 425 80C432.5 80 432.5 38 440 38C446.0 38 446.0 92 452 92C459.0 92 459.0 26 466 26C472.0 26 472.0 105 478 105C484.5 105 484.5 6 491 6C497.5 6 497.5 114 504 114C510.0 114 510.0 17 516 17C522.5 17 522.5 95 529 95C535.0 95 535.0 31 541 31C547.0 31 547.0 83 553 83C560.0 83 560.0 43 567 43C574.5 43 574.5 71 582 71C589.5 71 589.5 54 597 54C605.5 54 605.5 60 614 60C627.0 60 627.0 60 640 60H1000"/></svg>
 <h2>跟随深艾，<br><span>穿越新闻现场</span></h2>
-<div class="pitch"><p>从市民报料到大屏播出，一条新闻要经过哪些环节？滚动页面，跟着深艾去看看。</p>
+<div class="pitch"><p>一条市民线索，怎样成为城市大屏上的新闻？沿着信号出发，看看记者、编辑和导播如何接力。</p>
 <a class="pill" href="#products">跳至产品矩阵 <svg class="down"><use href="#arrow"/></svg></a></div>
 </div>
 <div id="sequence">
 <div class="pin">
-<div class="screen">
+<div class="screen" role="region" aria-label="深艾的信号之旅，左右方向键前进或后退，空格播放或暂停" tabindex="0">
+<div class="still" aria-hidden="true"></div>
 <canvas id="frames" width="1440" height="810" aria-hidden="true"></canvas>
 <video preload="none" muted playsinline id="source" aria-hidden="true"></video>
 <div class="mobileChapter"><small></small><button class="chapter" data-id="14"><strong></strong><svg class="up"><use href="#arrow"/></svg></button><p></p></div>
-<button id="showreel" class="watch"><svg><use href="#play"/></svg>完整播放</button>
-<div class="chapters" aria-label="选择短片章节"></div><div class="timeline"><span>滚动穿梭</span><input type="range" min="0" max="359" value="0" aria-label="短片播放位置" class="range"><output aria-hidden="true">00:00 / 00:15</output></div>
+<div class="film-nav">
+<button id="mode" hidden></button>
+<a href="#products">全部产品 <svg class="down"><use href="#arrow"/></svg></a></div>
+<div class="film-note" hidden><span role="status"></span><button id="retry" hidden>重新加载</button></div>
+<button class="unclutter" aria-label="隐藏画面信息" title="隐藏画面信息" aria-pressed="false">
+<svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" fill="none" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5"/><path d="M4 9h5V4m6 0v5h5M4 15h5v5m6 0v-5h5"/></svg>
+</button>
+<button id="showreel" class="watch"><svg><use href="#play"/></svg><span>播放短片</span></button>
+<div class="chapters" aria-label="选择短片章节"></div><div class="gesture" aria-hidden="true"></div>
 </div></div></div>
 </section>
+<section id="solutions" aria-labelledby="industryTitle">
+<div class="solution-head"><div><div class="label"><i></i>INDUSTRY SOLUTIONS</div><h2 id="industryTitle">行业解决方案</h2></div>
+<button id="copyIndustry"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65"><path d="M9 14.5l6-6m-4.7.9L14 5.7c5.1-5 9.7 1 5.2 5.3l-3.5 3.5m-2 0L10 18.3c-5 5-10-1-5.2-5.3l3.5-3.5"/></svg><span aria-live="polite">复制方案链接</span></button></div>
+<div id="industries" role="group" aria-label="选择行业"></div>
+<div id="proposal"></div></section>
 <section id="products" class="block">
 <div class="holder"><div class="label"><i></i>PRODUCTS</div><h2>产品矩阵<sup>21</sup></h2>
-<p class="gray">从一线采编到城市服务，按业务查找产品。</p>
-<label class="query"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" fill="none"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><input id="lookup" type="search" placeholder="搜索产品或功能" autocomplete="off" aria-label="搜索产品或功能"></label>
+<p class="gray">按业务浏览，或输入你想做的事。</p>
+<label class="query"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.65" fill="none"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><input id="lookup" type="search" placeholder="搜索产品或需求，例如举办马拉松" autocomplete="off" aria-label="搜索产品或功能"></label>
 <button id="sample"></button></div>
-<div><div id="directory"></div><div id="empty" hidden>没找到相关产品。<button>查看全部</button></div></div>
+<div><div id="matches" hidden></div><div id="directory"></div><div id="empty" hidden>没找到相关产品。<button>查看全部</button></div></div>
 </section>
 <section id="work" class="block">
 <div class="label"><i></i>IN PRACTICE</div>
-<div class="section-title"><h2>应用场景</h2><span><button class="circle" id="prevCase" aria-label="上一组场景"><svg class="left"><use href="#arrow"/></svg></button><button class="circle" id="nextCase" aria-label="下一组场景"><svg><use href="#arrow"/></svg></button></span></div>
-<div class="works"></div><div class="caseRail"></div>
+<div class="section-title"><h2>应用场景</h2><span><output id="caseCount" aria-label="当前案例"></output><button class="circle" id="prevCase" aria-label="上一组场景"><svg class="left"><use href="#arrow"/></svg></button><button class="circle" id="nextCase" aria-label="下一组场景"><svg><use href="#arrow"/></svg></button></span></div>
+<div class="works"></div><div class="caseRail" hidden></div>
 </section>
 <section id="about" class="block">
 <div class="building" role="img" aria-label="深圳广电大厦"></div>
@@ -90,9 +107,8 @@
 <span id="feedback" role="status">复制后可发给项目对接人，本页不会提交你的信息。</span>
 <div class="foot"><b>© 深圳广电数字科技有限公司 · 设计预览</b><a href="#home">回到顶部 <svg class="top"><use href="#arrow"/></svg></a></div>
 </footer>
-<dialog id="detail" aria-labelledby="detailTitle"><div class="toolbar"><button id="previous" hidden><svg class="left"><use href="#arrow"/></svg>返回</button><button class="circle close" aria-label="关闭详情">×</button></div><div id="info"></div></dialog>
-<dialog id="reel" aria-label="信号之旅短片">
-<button class="circle close" aria-label="关闭短片">×</button>
-<video id="movie" controls muted playsinline></video></dialog>
+<dialog id="detail" aria-labelledby="detailTitle"><div class="toolbar"><button id="previous" hidden><svg class="left"><use href="#arrow"/></svg>返回</button><button id="share">复制链接</button><button class="circle close" aria-label="关闭详情">×</button></div><div id="info"></div></dialog>
+<dialog id="deck" aria-label="商务演示"></dialog>
+<dialog id="enlarge" aria-label="查看大图"><button aria-label="关闭大图"><span>×</span></button></dialog>
 <div id="cursor" aria-hidden="true"></div><canvas id="wake" aria-hidden="true"></canvas>
 </body></html>
